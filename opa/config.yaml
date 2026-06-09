@@ -1,0 +1,5 @@
+# OPA server configuration reference.
+# Policies are loaded from ../policies at runtime via docker-compose volume mount.
+
+decision_logs:
+  console: false
